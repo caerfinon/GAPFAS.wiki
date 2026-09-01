@@ -9,6 +9,14 @@ The Terminal is the specific location at the base site that you must reach with 
 
 In this example of the Stock KSC You can see the Terminal Waypoint is positioned just in front of the SPH and the Runway Waypoint is in the center of the main runway. There are various variables in the Groups.cfg that need to be populated with the Waypoint information from the two locations above. 
 
+When editing the groups.cfg file, only change the data between these lines; 
+
+`//--Edit below this line-------------------------------------------------------------------------------- `
+
+`//--Edit above this line-------------------------------------------------------------------------------- `
+
+**Please note** that the KSC location on your particular world must always be the first (or 0 ) index of all the variables.
+
 ### Names
 The full name and the short name the base is known by. You can use any naming convention you like, I prefer full name and the 3 letter IATA Airport Code.  
 
