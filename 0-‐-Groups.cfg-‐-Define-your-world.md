@@ -40,7 +40,7 @@ The last item you need to define are the continuing flight locations for multi s
 
 `siteMultiFlight = [0,2,1]`
 
-For example: If you have a multi flight mission to the Island Airfield then the connecting flight will be to site 2 on the index. All the indexes begin and the number 0 and increment by 1 with each comma in the list. The continuing flight from the Island Airfield in this example would be the Desert Airfield.
+For example: If you have a multi flight mission to the Island Airfield then the connecting flight will be to site 2 on the index. All the indexes begin and the number 0 and increment by 1 with each comma in the list. The continuing flight from the Island Airfield in this example would be the Desert Airfield. The first index of the multiflight list is always 0 as it is the KSC.
 
 ### Adding More Bases
 
