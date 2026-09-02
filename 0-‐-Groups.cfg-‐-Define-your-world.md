@@ -48,7 +48,26 @@ To add more bases to the lists, just add a comma after the last value in the lis
 
 If you are building new bases it is a good practice to place your waypoints and collect the 7 variables as you go.    
  
+## Advanced Base Management
+
+Editing the Groups.cfg file to modify your world configuration can get messy If you have a lot of sites. To make it easier you can use a spreadsheet program to help keep it organized. 
+
+<img width="802" height="367" alt="Site Planning Spreadsheet" src="https://github.com/user-attachments/assets/eb2b2f73-6c85-4e71-8546-75658b6a456d" />
+
+In this example I use columns to define my sites. The first column contains the variable names and the open brace character followed by the data for my world's KSC information. The last column has the information for another site and the closed brace character to indicate the end of the list. I have coloured these columns in red to indicate caution when changing the information in them. You don't want to change the variable names or the brace positions in them. 
+
+The middle column only contains site data and it is safe to freely change. When you want to add a new site you can select the middle column and insert a new column that you can use to enter the 7 values to make a new site.
+
+Once you are happy with the sites you have entered in your spreadsheet you can use the save as a CVS file which will result in a file you cane open with a text editor like the image below; 
+   
+<img width="862" height="248" alt="CSV" src="https://github.com/user-attachments/assets/c355e281-8081-48bf-9703-53fca71e8b11" />
+
+Now you have the data you need that you can copy into the Groups.cfg file to update your base information. 
+Take case to copy the strings from your CSV file to the correct data nodes in the Groups.cfg file. 
+
+I have included my LibreOffice spreadsheet file for you use. It should open in Excel or Google Sheets if your prefer those programs.
+[GAPFAS Site Planner.ods](https://github.com/user-attachments/files/31758345/GAPFAS.Site.Planner.ods)
 
 
 
-
+ 
