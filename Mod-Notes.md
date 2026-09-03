@@ -17,4 +17,14 @@ There are lots of mods that provide Kerbal Konstructs statics for use in base cr
 - Kerbinside Remastered - You need to delete the Example Bases folder. Then you can build with the remaining statics.
 - Omega's Stockalike Structures: No Textures Required - Use as is
 - Ordinary Konstruction Co. - Delete the Bases folder.
-- Kerbinside Core (from CKAN) - This is just a collection of the statics from the older Kerbinside mod. No bases are included. 
+- Kerbinside Core (from CKAN) - This is just a collection of the statics from the older Kerbinside mod. No bases are included.
+
+# Additional Flight Related Mods
+
+## Adding Your Runway Information to Other Mods 
+
+## NavUtilities Continued
+
+## MechJeb2
+
+## Kramax Autopilot Continued
