@@ -58,7 +58,7 @@ In this example I use columns to define my sites. The first column contains the 
 
 The middle column only contains site data and it is safe to freely change. When you want to add a new site you can select the middle column and insert a new column that you can use to enter the 7 values to make a new site.
 
-Once you are happy with the sites you have entered in your spreadsheet you can use the save as a CVS file which will result in a file you cane open with a text editor like the image below; 
+Once you are happy with the sites you have entered in your spreadsheet you can use the save as a CVS file which will result in a file you can open with a text editor like the image below; 
    
 <img width="862" height="248" alt="CSV" src="https://github.com/user-attachments/assets/c355e281-8081-48bf-9703-53fca71e8b11" />
 
