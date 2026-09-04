@@ -19,6 +19,15 @@ There are lots of mods that provide Kerbal Konstructs statics for use in base cr
 - Ordinary Konstruction Co. - Delete the Bases folder.
 - Kerbinside Core (from CKAN) - This is just a collection of the statics from the older Kerbinside mod. No bases are included.
 
+# A Word About Life Support Mods
+I am a big fan of using life support mods in my career games for space travel missions, however for GAP style flights on the home world it can present a problem. If you use a life support mod that enforces spawned Kerbals to consume resources even if they are on the Home World then you should note of the following. 
+
+**Kerbals that are spawned on the map for missions have no resources with them and they will perish after the Life Support mod determines that the starving Kerbal dies.**
+
+This will cause any contract the Kerbals are associated with to fail. If your game experiences this, you will need to quickly complete any mission with a Kerbal spawned on the map or at least get that individual on a vessel with access to life support, before the starvation death occurs. 
+
+An exception to this is the **USI Life Support** mod. This mod does not enforce Life Support on the home world up to an altitude of 25 km. Spawned Kerbals seem to have figured out how to pop down to the local market and stock up on snacks all on their own.    
+
 # Additional Flight Related Mods
 
 ## Adding Your Runway Information to Other Mods 
