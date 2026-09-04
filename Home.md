@@ -4,7 +4,7 @@
 
 ## A Framework for Flight
 
-Unlike my other GAP mods, GAPFAS does not come preconfigured with a list of sites to fly to. It is a framework for the player to create their own worlds of sites using any Home World of their choice and Ketbal Konstructs to make the bases. 
+Unlike my other GAP mods, GAPFAS does not come preconfigured with an extensive list of sites to fly to. It is a framework for the player to create their own worlds of sites using any Home World of their choice and Ketbal Konstructs to make the bases. The only sites defined in the current groups.cfg file are the stock Kerbin runways for the Kerbal Space Center, Island Airfield, and Desert Airfield. These are provided as an example, however players will need to provide information about their own KK bases on their own home worlds to get any real benefit from this mod.  
 
 See the section [Groups.cfg Define your world](https://github.com/caerfinon/GAPFAS/wiki/Groups.cfg-%E2%80%90-Define-your-world) for details about creating the definitions to fly missions to your world's bases.   
 
