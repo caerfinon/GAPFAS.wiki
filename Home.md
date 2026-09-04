@@ -1,6 +1,6 @@
 # Welcome to the GAPFAS wiki!
 
-![alt](https://github.com/caerfinon/GAPFAS/blob/main/GameData/GAPFAS/Assets/Flags/GAPFAS.png)![alt](https://github.com/caerfinon/GAPFAS/blob/main/GameData/GAPFAS/Assets/Flags/KSPAS.png)
+<img width="1000" height="700" alt="GAPForAllSystems" src="https://github.com/user-attachments/assets/3bf508b7-9f37-4d62-bea1-4801123e8f58" />
 
 ## A Framework for Flight
 
