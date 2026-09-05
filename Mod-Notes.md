@@ -29,11 +29,41 @@ This will cause any contract the Kerbals are associated with to fail. If your ga
 An exception to this is the **USI Life Support** mod. This mod does not enforce Life Support on the home world up to an altitude of 25 km. Spawned Kerbals seem to have figured out how to pop down to the local market and stock up on snacks all on their own.    
 
 # Additional Flight Related Mods
-
 ## Adding Your Runway Information to Other Mods 
 
-## NavUtilities Continued
+The first thing you need to do is place a way-point at each end of the runway int the centre or it as shown in the picture.
 
+<img width="1565" height="431" alt="Runways" src="https://github.com/user-attachments/assets/1a66e391-7bc2-4f3b-8ab2-da08f38f613b" />
+
+It data from the way-points can then be used to create Module Manger patches for fight guidance mods. The waypoint data is as follows
+
+### KSC Runway 27
+* LAT: -0.0502662017742282
+* LON: -74.4895975546071
+* Heading: 270
+* Altitude: 68.9365570971277
+* Glideslope: 3
+
+### KSC Runway 09
+* LAT: -0.0485669398842699
+* LON: -74.7274874821721
+* Heading: 90
+* Altitude: 69.3240343627986
+* Glideslope: 3
+ 
 ## MechJeb2
+
+For mechjeb2 the way-point data can be used to create a Module Manger patch for each runway. 
+
+Runway 09 starts at the 09 way-point and ends at the 27 way-point
+Runway 27 starts at the 27 way-point and ends at the 09 way-point
+The touchdown point for large runways is generally set at 100. For shorter runways 60 or 50. 
+
+The final result can be a patch file that allows you to auto land at either of the runways.
+
+    
+[MM patch for Mechjeb2 LandingSites,txt](https://github.com/user-attachments/files/31870271/MM.patch.for.Mechjeb2.LandingSites.txt)
+
+
 
 ## Kramax Autopilot Continued
