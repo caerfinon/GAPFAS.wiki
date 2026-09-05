@@ -62,8 +62,28 @@ The touchdown point for large runways is generally set at 100. For shorter runwa
 The final result can be a patch file that allows you to auto land at either of the runways.
 
     
-[MM patch for Mechjeb2 LandingSites,txt](https://github.com/user-attachments/files/31870271/MM.patch.for.Mechjeb2.LandingSites.txt)
-
+Click to download [MM patch for Mechjeb2 LandingSites,txt](https://github.com/user-attachments/files/31870271/MM.patch.for.Mechjeb2.LandingSites.txt)
 
 
 ## Kramax Autopilot Continued
+
+I am particularly fond to this mod and I use it in all of my GAP related configurations. It is slightly more complex to set up however.
+
+Firstly you will need to use a piece of python code that was written by Scott Stone in 2018 and posted on the Kerbal Forums. I still use an old python 2.7 install to run it. Essentially you plug the information from the way-point into it and if generates a flight plan that starts at 12000 meters until touchdown. Very useful for landing space planes. 
+
+The command line calls look like this;  
+
+`python fpgen.py -p="Kerbin" -r="600" --name="KSC ILS 27" --description=by"Kerbin Space Center Airport" --latitude="-0.0502662017742282" --longitude="-74.4895975546071" --heading="270" -a="68" -g="3" -d`
+
+`python fpgen.py -p="Kerbin" -r="600" --name="KSC ILS 09" --description="Kerbin Space Center Airport" --latitude="-0.0485669398842699" --longitude="-74.7274874821721" --heading="90" -a="69" -g="3" -d`
+
+You can get full details of available features by using `python fpgen.py -h`
+
+The output of the command line will generate lot of information you only need to copy the flight plan elements to make a patch file. 
+
+Click to download [MM patch for KramaxAutoPilot.txt](https://github.com/user-attachments/files/31870483/MM.patch.for.KramaxAutoPilot.txt)
+
+This file contains the fpgen.py script [fpgen.zip](https://github.com/user-attachments/files/31870491/fpgen.zip)
+
+
+     
