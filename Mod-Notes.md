@@ -31,7 +31,7 @@ An exception to this is the **USI Life Support** mod. This mod does not enforce 
 # Additional Flight Related Mods
 ## Adding Your Runway Information to Other Mods 
 
-The first thing you need to do is place a way-point at each end of the runway int the centre or it as shown in the picture.
+The first thing you need to do is place a way-point at each end of the runway in the centre or it as shown in the picture.
 
 <img width="1565" height="431" alt="Runways" src="https://github.com/user-attachments/assets/1a66e391-7bc2-4f3b-8ab2-da08f38f613b" />
 
