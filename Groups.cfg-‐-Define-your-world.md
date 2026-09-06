@@ -46,7 +46,7 @@ If you are building new bases it is a good practice to place your waypoints and 
  
 ## Advanced Base Management
 
-Editing the Groups.cfg file to modify your world configuration can get messy If you have a lot of sites. To make it easier you can use a spreadsheet program to help keep it organized. 
+Editing the GAPFASContractGroupPatch.cfg file to modify your world configuration can get messy If you have a lot of sites. To make it easier you can use a spreadsheet program to help keep it organised. 
 
 <img width="802" height="367" alt="Site Planning Spreadsheet" src="https://github.com/user-attachments/assets/eb2b2f73-6c85-4e71-8546-75658b6a456d" />
 
@@ -58,8 +58,7 @@ Once you are happy with the sites you have entered in your spreadsheet you can u
    
 <img width="862" height="248" alt="CSV" src="https://github.com/user-attachments/assets/c355e281-8081-48bf-9703-53fca71e8b11" />
 
-Now you have the data you need that you can copy into the Groups.cfg file to update your base information. 
-Take case to copy the strings from your CSV file to the correct data nodes in the Groups.cfg file. 
+Now you have the data you need that you can copy into the GAPFASContractGroupPatch.cfg file to update your base information.
 
 I have included my LibreOffice spreadsheet file for you use. It should open in Excel or Google Sheets if your prefer those programs.
 [GAPFAS Site Planner.ods](https://github.com/user-attachments/files/31758345/GAPFAS.Site.Planner.ods)
