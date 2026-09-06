@@ -51,6 +51,42 @@ It data from the way-points can then be used to create Module Manger patches for
 * Altitude: 69.3240343627986
 * Glideslope: 3
  
+## NavUtilities Updated 
+
+This mod provides HSI and Instrument Landing System for both standalone and RPM. It comes with Stock runways defined, but a player can use the mod's UI to create custom runway definitions 
+
+To create a custom runway definition you need to position a Kerbal or a probe at one of the runway way-points you created earlier. Once there, use the mod's UI Icon to open up the mod settings. 
+
+* [Right Mouse Click on Icon].
+
+<img width="699" height="569" alt="NAV1" src="https://github.com/user-attachments/assets/afaa21e5-e50c-4ff5-941c-636666cc196d" />
+
+* Click on **Custom Rwys** button. 
+* Fill in the information from your runway waypoint.
+* Do not select the Auto Hdg or Auto Alt settings.
+* Select the marker settings if you want audible indications when you reach the outer, middle, and inner markers during landing
+* Press the Create Runway button. 
+
+<img width="801" height="468" alt="NAV2" src="https://github.com/user-attachments/assets/45ab9bdf-7f5a-4dd9-b6cd-f6dd1ae378bd" />
+
+* Your new runway settings have been captured. 
+
+<img width="776" height="416" alt="NAV3" src="https://github.com/user-attachments/assets/0417b2ad-df5b-4cb5-a6f1-d6b9d346905a" />
+
+You new runway information will be saved to the folder GameData/NavInstruments/PluginData in a file called **customRunways.cfg**.
+
+<img width="316" height="387" alt="image" src="https://github.com/user-attachments/assets/1be61bd9-228d-4f23-8e5a-d7e7d48341e3" />
+
+You want to copy this information from **customRunways.cfg** and make it into a Module Manager patch file. 
+
+<img width="348" height="387" alt="image" src="https://github.com/user-attachments/assets/74d096e4-7186-44ce-8a37-87d386adce96" />
+
+Save your new NavUtilities Updated patchfile where you normally store your Modual Manager patches.
+
+When you have copied the information to your patch file you can select the runway you just made from the mod's UI and delete it. 
+
+Repeat this process for all the runways you want this navigation feature for. 
+
 ## MechJeb2
 
 For mechjeb2 the way-point data can be used to create a Module Manger patch for each runway. 
@@ -62,7 +98,7 @@ The touchdown point for large runways is generally set at 100. For shorter runwa
 The final result can be a patch file that allows you to auto land at either of the runways.
 
     
-Click to download [MM patch for Mechjeb2 LandingSites,txt](https://github.com/user-attachments/files/31870271/MM.patch.for.Mechjeb2.LandingSites.txt)
+Click to download [MM patch for Mechjeb2 LandingSites.txt](https://github.com/user-attachments/files/31870271/MM.patch.for.Mechjeb2.LandingSites.txt)
 
 
 ## Kramax Autopilot Continued
