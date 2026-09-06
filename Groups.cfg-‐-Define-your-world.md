@@ -1,6 +1,6 @@
 # The Group.cfg File 
 
-The groups configuration file is where you define where all the bases are located that you want to fly contracts to. Each base is defined by two waypoints, the Runway and the Terminal. The file is located in the GAPFAS folder and can be edited with any text editor. 
+The groups configuration file is where you define where all the bases are located that you want to fly contracts to. Each base is defined by two waypoints, the Runway and the Terminal.
 
 The Runway is the definition of the geographical location of the base. It is typically in the centre of the main runway. 
 The Terminal is the specific location at the base site that you must reach with your aircraft to complete the mission parameters of the contract. It typically located in an area of the base that is connected to the runway by flat taxiways that can be used when moving the aircraft into position on the ground. 
@@ -9,11 +9,7 @@ The Terminal is the specific location at the base site that you must reach with 
 
 In this example of the Stock KSC You can see the Terminal Waypoint is positioned just in front of the SPH and the Runway Waypoint is in the center of the main runway. There are various variables in the Groups.cfg that need to be populated with the Waypoint information from the two locations above. 
 
-When editing the groups.cfg file, only change the data between these lines; 
-
-`//--Edit below this line-------------------------------------------------------------------------------- `
-
-`//--Edit above this line-------------------------------------------------------------------------------- `
+Do not edit the groups.cfg file directly. In order not to overwrite your hard work you need to define all of your base information in a Module Manager patch file. In the GAPFAS/Patches folder there is a file named **GAPFASContractGroupPatch.cfg.StockTemplate**. Copy the file to **GAPFASContractGroupPatch.cfg** so that both files exist. The new file is where you will enter all of your base information. When your game boots up, Module manager will patch your base data into the GAPFAS Groups.cfg file for in game use. 
 
 **Please note** that the KSC location on your particular world must always be the first (or 0 ) index of all the variables.
 
