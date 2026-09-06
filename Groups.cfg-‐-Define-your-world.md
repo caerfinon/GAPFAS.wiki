@@ -9,7 +9,7 @@ The Terminal is the specific location at the base site that you must reach with 
 
 In this example of the Stock KSC You can see the Terminal Waypoint is positioned just in front of the SPH and the Runway Waypoint is in the center of the main runway. There are various variables in the Groups.cfg that need to be populated with the Waypoint information from the two locations above. 
 
-Do not edit the groups.cfg file directly. In order not to overwrite your hard work you need to define all of your base information in a Module Manager patch file. In the GAPFAS/Patches folder there is a file named **GAPFASContractGroupPatch.cfg.StockTemplate**. Copy this file to a directory in your GameData where you normally keep your Module Manager patch files. Rename the file to GAPFASContractGroupPatch.cfg. When your game boots up, Module manager will patch your base data into the GAPFAS Groups.cfg file for in game use. 
+**Do not edit the groups.cfg file directly.** In order not to overwrite your hard work you need to define all of your base information in a Module Manager patch file. In the GAPFAS/Patches folder there is a file named **GAPFASContractGroupPatch.cfg.StockTemplate**. Copy this file to a directory in your GameData where you normally keep your Module Manager patch files. Rename the file to GAPFASContractGroupPatch.cfg. When your game boots up, Module manager will patch your base data into the GAPFAS Groups.cfg file for in game use. 
 
 **Please note** that the KSC location on your particular world must always be the first (or 0 ) index of all the variables.
 
@@ -58,7 +58,7 @@ Once you are happy with the sites you have entered in your spreadsheet you can u
    
 <img width="862" height="248" alt="CSV" src="https://github.com/user-attachments/assets/c355e281-8081-48bf-9703-53fca71e8b11" />
 
-Now you have the data you need that you can copy into the GAPFASContractGroupPatch.cfg file to update your base information.
+Now you have the data you need that you can copy into the **GAPFASContractGroupPatch.cfg** file to update your base information.
 
 I have included my LibreOffice spreadsheet file for you use. It should open in Excel or Google Sheets if your prefer those programs.
 [GAPFAS Site Planner.ods](https://github.com/user-attachments/files/31758345/GAPFAS.Site.Planner.ods)
