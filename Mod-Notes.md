@@ -35,7 +35,7 @@ The first thing you need to do is place a way-point at each end of the runway in
 
 <img width="1565" height="431" alt="Runways" src="https://github.com/user-attachments/assets/1a66e391-7bc2-4f3b-8ab2-da08f38f613b" />
 
-It data from the way-points can then be used to create Module Manger patches for fight guidance mods. The waypoint data is as follows
+The data from the way-points can then be used to create Module Manger patches for fight guidance mods. The way-point data is as follows
 
 ### KSC Runway 27
 * LAT: -0.0502662017742282
