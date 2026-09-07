@@ -104,7 +104,7 @@ Click to download [MM patch for Mechjeb2 LandingSites.txt](https://github.com/us
 
 I am particularly fond to this mod and I use it in all of my GAP related configurations. It is slightly more complex to set up however.
 
-Firstly you will need to use a piece of python code that was written by Scott Stone in 2018 and posted on the Kerbal Forums. I still use an old python 2.7 install to run it. Essentially you plug the information from the way-point into it and if generates a flight plan that starts at 12000 meters until touchdown. Very useful for landing space planes. 
+Firstly you will need to use a piece of python code that was written by Scott Stone in 2018 and posted on the Kerbal Forums. I still use an old python 2.7 install to run it. Essentially you plug the information from the way-point into it and generate a flight plan that starts at 12000 meters until touchdown. Very useful for landing space planes. 
 
 The command line calls look like this;  
 
