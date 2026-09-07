@@ -108,7 +108,7 @@ Firstly you will need to use a piece of python code that was written by Scott St
 
 The command line calls look like this;  
 
-`python fpgen.py -p="Kerbin" -r="600" --name="KSC ILS 27" --description=by"Kerbin Space Center Airport" --latitude="-0.0502662017742282" --longitude="-74.4895975546071" --heading="270" -a="68" -g="3" -d`
+`python fpgen.py -p="Kerbin" -r="600" --name="KSC ILS 27" --description="Kerbin Space Center Airport" --latitude="-0.0502662017742282" --longitude="-74.4895975546071" --heading="270" -a="68" -g="3" -d`
 
 `python fpgen.py -p="Kerbin" -r="600" --name="KSC ILS 09" --description="Kerbin Space Center Airport" --latitude="-0.0485669398842699" --longitude="-74.7274874821721" --heading="90" -a="69" -g="3" -d`
 
