@@ -91,13 +91,12 @@ Repeat this process for all the runways you want this navigation feature for.
 
 For mechjeb2 the way-point data can be used to create a Module Manger patch for each runway. 
 
-Runway 09 starts at the 09 way-point and ends at the 27 way-point
-Runway 27 starts at the 27 way-point and ends at the 09 way-point
-The touchdown point for large runways is generally set at 100. For shorter runways 60 or 50. 
+* Runway 09 starts at the 09 way-point and ends at the 27 way-point
+* Runway 27 starts at the 27 way-point and ends at the 09 way-point
+* The touchdown point for large runways is generally set at 100. For shorter runways 60 or 50. 
 
 The final result can be a patch file that allows you to auto land at either of the runways.
 
-    
 Click to download [MM patch for Mechjeb2 LandingSites.txt](https://github.com/user-attachments/files/31870271/MM.patch.for.Mechjeb2.LandingSites.txt)
 
 
