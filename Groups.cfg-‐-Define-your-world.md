@@ -9,7 +9,11 @@ The Terminal is the specific location at the base site that you must reach with 
 
 In this example of the Stock KSC You can see the Terminal Waypoint is positioned just in front of the SPH and the Runway Waypoint is in the center of the main runway. There are various variables in the Groups.cfg that need to be populated with the Waypoint information from the two locations above. 
 
-**Do not edit the groups.cfg file directly.** In order not to overwrite your hard work you need to define all of your base information in a Module Manager patch file. In the GAPFAS/Patches folder there is a file named **GAPFASContractGroupPatch.cfg.StockTemplate**. Copy this file to a directory in your GameData where you normally keep your Module Manager patch files. Rename the file to GAPFASContractGroupPatch.cfg. When your game boots up, Module manager will patch your base data into the GAPFAS Groups.cfg file for in game use. 
+**Do not edit the groups.cfg file directly.** In order not to overwrite your hard work you need to define all of your base information in a Module Manager patch file. In the GAPFAS/Patches folder there is a file named **GAPFASContractGroupPatch.cfg.StockTemplate**. Copy this file to a directory in your GameData where you normally keep your Module Manager patch files. Rename the file to GAPFASContractGroupPatch.cfg. When your game boots up, Module manager will patch your base data into the GAPFAS Groups.cfg file for in game use.
+
+In Version 1.0.1 two additional **StockTemplates** have been added for use.
+* **GAPFASContractGroupPatch-KerbinSideRemastered.cfg.StockTemplate** - defines all the original sites that come with that base mod
+* **GAPFASContractGroupPatch-JNSQ-KSRGAP.cfg.StockTemplate** - all the base details for JNSQ version 0.9.0. Additional bases after this version are not included, but can be added by the player as outlined in this Wiki
 
 **Please note** that the KSC location on your particular world must always be the first (or 0 ) index of all the variables.
 
