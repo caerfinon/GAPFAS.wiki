@@ -13,7 +13,7 @@ See the section [Groups.cfg Define your world](https://github.com/caerfinon/GAPF
 ### KSP Air Service Science
 Science missions come in two flavours 
 1. Milestone missions designed to progress through the various stages of atmospheric flight until ultimately reaching orbit using an SSTO Aircraft
-2. Science collection from your planet while flying either in low atmosphere, or high in the stratosphere. There is also a mission to collect science from rare locations which may require either a water landing or a ground landing of your aircraft
+2. Science collection from your planet while flying either in low atmosphere, or high in the stratosphere. There is also a mission to collect science from rare locations which may require either a water landing or a ground landing of your aircraft. All altitudes from the Science Collection missions is Above Ground Terrain(AGT) not Above Sea Level(ASL). Make sure to set your altimeter to better align your flight to the target way-point.  
 
 ### KSP Air Service Transport
 There are three types of Transport missions
