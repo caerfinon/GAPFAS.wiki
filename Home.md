@@ -34,3 +34,7 @@ For mission type 1 there is a progression of minimum aircraft sizes that are req
 With all these aircraft flying about there are bound to be some issues and pilots will need to be rescued. Aircraft capable of land and water landings and possibly with VTOL abilities will be required
 1. Rescue missions of downed pilots near a random base located on the ground or in the water
 2. A Missing Aircraft is spawned at a random location on the Home World. An aircraft must be sent to rescue the pilot and optionally recover the flight data recorder from the missing aircraft's cockpit inventory. EVA Construction is required to attach the part to your rescue aircraft. Ensure you have an open attach node on your aircraft to attach the Black Box to.
+
+### Boffins
+
+A Boffin is a Kerbal who will accompany some of your missions as an observer. At the completion of your mission the Boffin may or may not join your space Program  
