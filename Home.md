@@ -37,4 +37,4 @@ With all these aircraft flying about there are bound to be some issues and pilot
 
 ### Boffins
 
-A Boffin is a Kerbal who will accompany some of your missions as an observer. At the completion of your mission the Boffin may or may not join your space Program  
+A Boffin is a Kerbal who will accompany some of your missions as an observer. At the completion of your mission the Boffin may or may not join your space program  
